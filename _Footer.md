@@ -1,1 +1,1 @@
-**XaliUtil** — [Repository](https://github.com/Xalitoria/xali-util) · [README](https://github.com/Xalitoria/xali-util/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-util/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-util/](https://wiki.xalitoria.com/xali-util/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)
